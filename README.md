@@ -1,4 +1,5 @@
 # Erono OS
+v0.1-beta.17 2026.0.15
 
 A small hobby operating system written in C# with [Cosmos](https://github.com/CosmosOS/Cosmos). It runs in a virtual machine.
 
