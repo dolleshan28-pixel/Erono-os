@@ -1,4 +1,3 @@
-# Erono-os
 # Erono OS
 
 A small hobby operating system written in C# with [Cosmos](https://github.com/CosmosOS/Cosmos). It runs in a virtual machine.
